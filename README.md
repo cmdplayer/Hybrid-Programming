@@ -3,7 +3,7 @@
 ![Build](https://img.shields.io/badge/build-0%2F12%20compilers%20approve-red)
 ![Tests](https://img.shields.io/badge/tests-0%20run%20%C2%B7%200%20failed-brightgreen)
 ![Vibes](https://img.shields.io/badge/vibes-100%25-blueviolet)
-![License](https://img.shields.io/badge/license-TBD-lightgrey)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 > **十二个扩展名。七行代码。零个编译器愿意认领。**
 > **正经一秒：** 这是一个玩笑项目，不是能运行的语言、编译器或 Hello World。请勿用于生产环境——它连“环境”都进不去。
@@ -60,16 +60,15 @@ func main() -> int {
 
 ### 快速开始
 
-```bash
-git clone https://github.com/cmdplayer/Hybrid-Programming.git
-cd Hybrid-Programming
-```
+1. 打开 https://github.com/cmdplayer/Hybrid-Programming/。
+2. 点 Code，点 Download ZIP。
+3. 找到下载的 ZIP，解压。
 
 然后：
 
 1. 用你最爱的 IDE 打开源代码。
-2. 欣赏语法高亮在十二种语言之间反复横跳。
-3. 任选一个编译器，按 Enter。
+2. 欣赏语法高亮和错误下划线在十二种语言之间反复横跳。
+3. 任选一个编译器，按 F9。
 4. 被拒绝后换一个编译器，重复此步骤，直到集齐 12 种不同的错误提示。
 5. 回到这里，给项目点个 Star。
 
@@ -107,7 +106,7 @@ Hello, World!
 ### 常见问题
 
 **Q：这是什么语言写的？**
-A：是。
+A：什么。
 
 **Q：能编译吗？**
 A：能。在另一个平行宇宙里已经通过 CI 了。这个宇宙还在装依赖。
@@ -127,9 +126,6 @@ A：因为已经找不到更礼貌的说法了。命名事故的完整过程不�
 **Q：这个项目能用于生产环境吗？**
 A：不能。生产环境也不敢让它靠近。
 
-### 开源协议
-
-玩笑和 README 随便引用。至于源代码的正式开源协议——**还没选**。公开前记得补一份 `LICENSE`；没有许可证的公开仓库，严格来说还算不上真正的开源项目哦。
 
 ### 致谢
 
